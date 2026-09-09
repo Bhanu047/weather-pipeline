@@ -1,0 +1,4 @@
+# Only needed to run the DAG under Airflow. The CLI does not require these.
+-r requirements.txt
+apache-airflow>=2.9
+pendulum>=3.0
